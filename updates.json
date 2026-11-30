@@ -1,5 +1,5 @@
 {
-  "version": "1.8.2",
-  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.8.2/MunizMusic-1.8.2-universal.apk",
-  "notes": "Fim dos avisos do app antigo: o Muniz Music agora só procura atualização no próprio canal. Ajustes mais enxutos, sem o que era do Musify. Player com a capa nítida em alta resolução, fundo com a cor da própria música e controles agrupados, mais fáceis de acertar."
+  "version": "1.8.3",
+  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.8.3/MunizMusic-1.8.3-universal.apk",
+  "notes": "O Muniz IA agora é DJ Muniz e lembra da conversa: pedir mais músicas acrescenta em vez de recomeçar. Busca com capa no histórico, biblioteca em cartões e o logo de verdade no topo da home. O cartão de continuar ouvindo pode ser arrastado para excluir."
 }
