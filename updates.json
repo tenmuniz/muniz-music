@@ -1,5 +1,5 @@
 {
-  "version": "1.8.4",
-  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.8.4/MunizMusic-1.8.4-universal.apk",
-  "notes": "Mini player arrastavel para fechar o que esta tocando. O card de continuar ouvindo nao aparece mais repetido quando a musica ja esta no mini player. DJ Muniz com logo, titulo em degrade, exemplos em cartoes e caixa de digitar com botao de enviar em degrade."
+  "version": "1.8.5",
+  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.8.5/MunizMusic-1.8.5-universal.apk",
+  "notes": "Capa das coleções com cantos arredondados e halo da marca, cabeçalho mais baixo, um só botão de tocar em playlist, artista, curtidas e offline. Fim dos recortes de cookie e trevo, títulos de seção com ícone em bloco, busca em pastilha, telas vazias padronizadas e barra de baixo com os nomes sempre visíveis."
 }
