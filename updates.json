@@ -1,5 +1,5 @@
 {
-  "version": "1.8.0",
-  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.8.0/MunizMusic-1.8.0-universal.apk",
-  "notes": "Muniz AI agora entende pedido por artista sem numero (quero umas do Travis Scott) e nao devolve mais so MPB. A capa da musica ocupa a tela toda no player. Nova secao Muniz Studio na home com DNA, hoje e Match a um toque, e o icone novo do app."
+  "version": "1.8.1",
+  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.8.1/MunizMusic-1.8.1-universal.apk",
+  "notes": "Capa do player proporcional: o fundo usa a propria capa desfocada, sem esticar nem dar zoom, e a capa nitida aparece inteira no cartao. Muniz AI entende artista sem numero e nao devolve mais so MPB. Nova secao Muniz Studio na home e icone novo do app."
 }
