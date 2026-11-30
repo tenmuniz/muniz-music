@@ -1,5 +1,5 @@
 {
-  "version": "1.6.1",
-  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.6.1/MunizMusic-1.6.1-universal.apk",
-  "notes": "Insights com periodos e comparacao, Muniz DNA em constelacao, Muniz Match por codigo, modo carro e fila que nao repete o mesmo artista."
+  "version": "1.7.0",
+  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.7.0/MunizMusic-1.7.0-universal.apk",
+  "notes": "Muniz AI entende pedidos por artista, tipo 4 de fulano, 2 do ciclano e a mais tocada da banda tal, junta tudo numa playlist e agora tambem aceita ditado por voz. O instalador de atualizacao foi corrigido no Android."
 }
