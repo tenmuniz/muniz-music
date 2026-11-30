@@ -1,5 +1,5 @@
 {
-  "version": "1.8.1",
-  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.8.1/MunizMusic-1.8.1-universal.apk",
-  "notes": "Capa do player proporcional: o fundo usa a propria capa desfocada, sem esticar nem dar zoom, e a capa nitida aparece inteira no cartao. Muniz AI entende artista sem numero e nao devolve mais so MPB. Nova secao Muniz Studio na home e icone novo do app."
+  "version": "1.8.2",
+  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.8.2/MunizMusic-1.8.2-universal.apk",
+  "notes": "Fim dos avisos do app antigo: o Muniz Music agora só procura atualização no próprio canal. Ajustes mais enxutos, sem o que era do Musify. Player com a capa nítida em alta resolução, fundo com a cor da própria música e controles agrupados, mais fáceis de acertar."
 }
