@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
-  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.7.0/MunizMusic-1.7.0-universal.apk",
-  "notes": "Muniz AI entende pedidos por artista, tipo 4 de fulano, 2 do ciclano e a mais tocada da banda tal, junta tudo numa playlist e agora tambem aceita ditado por voz. O instalador de atualizacao foi corrigido no Android."
+  "version": "1.8.0",
+  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.8.0/MunizMusic-1.8.0-universal.apk",
+  "notes": "Muniz AI agora entende pedido por artista sem numero (quero umas do Travis Scott) e nao devolve mais so MPB. A capa da musica ocupa a tela toda no player. Nova secao Muniz Studio na home com DNA, hoje e Match a um toque, e o icone novo do app."
 }
