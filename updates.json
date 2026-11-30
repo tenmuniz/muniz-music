@@ -1,5 +1,5 @@
 {
-  "version": "1.8.3",
-  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.8.3/MunizMusic-1.8.3-universal.apk",
-  "notes": "O Muniz IA agora é DJ Muniz e lembra da conversa: pedir mais músicas acrescenta em vez de recomeçar. Busca com capa no histórico, biblioteca em cartões e o logo de verdade no topo da home. O cartão de continuar ouvindo pode ser arrastado para excluir."
+  "version": "1.8.4",
+  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.8.4/MunizMusic-1.8.4-universal.apk",
+  "notes": "Mini player arrastavel para fechar o que esta tocando. O card de continuar ouvindo nao aparece mais repetido quando a musica ja esta no mini player. DJ Muniz com logo, titulo em degrade, exemplos em cartoes e caixa de digitar com botao de enviar em degrade."
 }
