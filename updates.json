@@ -1,5 +1,5 @@
 {
-  "version": "1.8.5",
-  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.8.5/MunizMusic-1.8.5-universal.apk",
-  "notes": "Capa das coleções com cantos arredondados e halo da marca, cabeçalho mais baixo, um só botão de tocar em playlist, artista, curtidas e offline. Fim dos recortes de cookie e trevo, títulos de seção com ícone em bloco, busca em pastilha, telas vazias padronizadas e barra de baixo com os nomes sempre visíveis."
+  "version": "1.8.6",
+  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.8.6/MunizMusic-1.8.6-universal.apk",
+  "notes": "Widget da tela inicial refeito: anterior, tocar/pausar e proxima funcionam direto do widget, a capa aparece redonda e fica em cache, e o cartao virou 4x2 com a cara da marca."
 }
