@@ -1,5 +1,5 @@
 {
-  "version": "1.8.6",
-  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.8.6/MunizMusic-1.8.6-universal.apk",
-  "notes": "Widget da tela inicial refeito: anterior, tocar/pausar e proxima funcionam direto do widget, a capa aparece redonda e fica em cache, e o cartao virou 4x2 com a cara da marca."
+  "version": "1.8.7",
+  "apkUrl": "https://github.com/tenmuniz/muniz-music/releases/download/1.8.7/MunizMusic-1.8.7-universal.apk",
+  "notes": "Podcasts no app: o botao Podcasts abaixo da busca acha programas pelo nome, lista todos os episodios com data e duracao e toca direto na fila. Episodio de video vem com selo e botao para abrir o video."
 }
